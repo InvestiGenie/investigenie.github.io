@@ -65,7 +65,7 @@ async function loadReleases() {
     });
     if (response.status === 404) {
       releaseEmpty.hidden = false;
-      releaseStatus.textContent = 'No stable release is available yet.';
+      releaseStatus.textContent = 'No stable release is available yet';
       return;
     }
     if (!response.ok) throw new Error(`GitHub returned ${response.status}`);
@@ -75,7 +75,7 @@ async function loadReleases() {
 
     releaseList.replaceChildren(renderRelease(release));
     releaseEmpty.hidden = true;
-    releaseStatus.textContent = 'Latest stable release from GitHub.';
+    releaseStatus.textContent = 'Latest stable release from GitHub';
   } catch {
     releaseStatus.hidden = true;
     releaseFallback.hidden = false;
@@ -91,12 +91,12 @@ function renderDiagrams() {
     theme: 'base',
     themeVariables: {
       fontFamily: 'DM Mono, Consolas, monospace',
-      fontSize: '12px',
-      primaryColor: '#e4f6fa',
+      fontSize: '13px',
+      primaryColor: '#ecfeff',
       primaryTextColor: '#121a35',
-      primaryBorderColor: '#66a9b9',
-      lineColor: '#566783',
-      secondaryColor: '#e9eef9',
+      primaryBorderColor: '#0e7490',
+      lineColor: '#5d6885',
+      secondaryColor: '#eef2f9',
       tertiaryColor: '#f5f7fc',
     },
   });
